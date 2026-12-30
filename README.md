@@ -54,3 +54,12 @@ Source: kaspa-master-file README Now, `master.json` section `now`, AGENTS.md, DE
 ## How a challenge works
 
 Build writes a cell. Challenger marks agree / disagree / unverified. Ask does the same here, from the chat, with a URL or hash. stp picks. Differences stay until they are resolved with a source.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
